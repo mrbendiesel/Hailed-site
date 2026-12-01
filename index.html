@@ -29,13 +29,19 @@
 </style>
 <link rel="stylesheet" href="/assets/hailed-brand.css">
 <link rel="icon" type="image/svg+xml" href="/assets/hailed-favicon.svg">
-</head>
+<style>
+.field-report-links{display:flex;flex-wrap:wrap;align-items:center;column-gap:1rem;row-gap:.65rem;border-top:1px solid var(--line);padding:1rem clamp(1rem,3vw,2rem)}
+.field-report-links .field-link{border:0;padding:0;font-size:.94rem}
+.field-report-links .field-link:last-child{color:var(--muted)}
+.field-report-links .field-link:focus-visible{outline-offset:3px}
+.field-report-archive a{text-decoration:underline;text-underline-offset:.25em}
+</style></head>
 <body>
 <header class="site-header"><nav class="frame nav" aria-label="Main navigation"><a class="brand" href="#top" aria-label="HAILED, top"><img class="hailed-wordmark" src="/assets/hailed-wordmark.svg" alt="" width="1300" height="348"></a><div class="nav-links"><a href="#experience">Field Report</a><a href="#approach">Our Approach</a><a href="#review">Visibility Review</a></div><a class="nav-cta" href="#review">Explore HAILED &nbsp;↗</a></nav></header>
 <main id="top"><section class="hero" aria-labelledby="hero-title"><div class="facet-wrap" aria-hidden="true"><div class="facet one"></div><div class="facet two"></div><div class="accent-ray"></div></div><div class="frame hero-grid"><div class="hero-copy"><div class="eyebrow">AI Visibility Intelligence</div><h1 id="hero-title">They ask AI.<br><em>Will it say<br>your name?</em></h1><p class="intro">Your next customer may ask an AI assistant who to hire. HAILED investigates whether your business appears in those answers, what may be holding it back, and where to focus next.</p><div class="hero-actions"><a class="solid-cta" href="#experience">See the field report</a><a class="text-cta" href="#review">Request a real review &nbsp;→</a></div><div class="trust-line"><b>Test real questions</b><span></span><b>Identify visibility gaps</b><span></span><b>Build the plan</b></div></div>
 <aside class="field-preview" aria-labelledby="field-preview-title">
   <div class="field-preview-top">
-    <span class="field-kicker">Field report</span>
+    <span class="field-kicker">This Month’s Field Report</span>
     <span class="field-location">Lake Jackson, Texas</span>
   </div>
   <div class="field-preview-body">
@@ -43,10 +49,13 @@
     <img class="field-preview-photo" src="/assets/advanced-nutrition-storefront.png" alt="Advanced Nutrition storefront in Lake Jackson, Texas" width="2400" height="1139" decoding="async">
     <div class="field-preview-stat">
       <strong>319</strong>
-      <span>Google AI search impressions<br>in 28 days</span>
+      <span>Google AI search impressions<br>in 28 days<br><b>Up 118%</b> from 146 in the previous 28 days</span>
     </div>
   </div>
+  <div class="field-report-links">
   <a class="field-link" href="#experience">See the Advanced Nutrition field report</a>
+  <a class="field-link" href="#field-report-archive">Browse the Field Report Archive</a>
+</div>
 </aside>
 </div></section>
 <div id="sample"></div><div class="scroll-line"></div><section class="proof-strip" id="approach"><div class="frame strip-grid"><div class="strip-item"><div class="strip-number">01</div><div><div class="strip-title">Check the answers</div><div class="strip-desc">Look at the questions real customers ask across relevant AI experiences.</div></div></div><div class="strip-item"><div class="strip-number">02</div><div><div class="strip-title">Understand the gaps</div><div class="strip-desc">Identify what can be verified about a business's visibility and supporting signals.</div></div></div><div class="strip-item"><div class="strip-number">03</div><div><div class="strip-title">Improve with purpose</div><div class="strip-desc">Prioritize measurable improvements, without promising a specific AI recommendation.</div></div></div></div></section>
@@ -107,7 +116,11 @@
     </div>
   </div>
 </section>
-<div id="audit"></div><section class="action-band" id="review"><div class="frame"><div class="eyebrow" style="justify-content:center">Private Visibility Review</div><h2>Don't guess. Find out.</h2><p>HAILED checks the actual questions that matter to your business and explains what the evidence shows.</p>
+<section class="section field-report-archive" id="field-report-archive" aria-labelledby="archive-title"><div class="frame">
+<div class="eyebrow">HAILED Field Reports</div><h2 id="archive-title">Field Report Archive</h2>
+<p><a href="#experience">Advanced Nutrition · Lake Jackson, Texas</a></p>
+<p>319 Google AI search impressions from Oct. 21 to Nov. 17, 2026.</p>
+</div></section><div id="audit"></div><section class="action-band" id="review"><div class="frame"><div class="eyebrow" style="justify-content:center">Private Visibility Review</div><h2>Don't guess. Find out.</h2><p>HAILED checks the actual questions that matter to your business and explains what the evidence shows.</p>
 <div class="audit-form">
 <div class="audit-grid"><label>Business name<input id="quick-business" autocomplete="organization"></label><label>What would a customer ask AI?<textarea id="quick-question" rows="2"></textarea></label></div>
 <button class="solid-cta" type="button" id="request-check">Request my visibility check →</button>
